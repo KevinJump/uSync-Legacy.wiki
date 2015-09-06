@@ -2,6 +2,7 @@ uSync has been written to support a number of diffrent ways of working, here are
 
 # Standard 
 `Import = True, ExporAtStartup = False, ExportOnSave = True`
+
 Multiple developers, each working on an independent version of umbraco (no shared files or db).
 
 * At start up uSync will import any settings from disk into umbraco.
