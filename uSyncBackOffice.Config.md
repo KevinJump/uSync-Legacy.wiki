@@ -1,8 +1,4 @@
-# 
-the behavior of uSync.BackOffice is controlled via uSyncBackOffice.Config, there are some other serialization settings in uSyncCore.Config, but most settings live here.
-
-## Behavoir.
-The core behaviors of uSync are controlled inside the config file.
+The behavior of uSync.BackOffice is controlled via uSyncBackOffice.Config, there are some other serialization settings in uSyncCore.Config, but most settings live here.
 
 ### Import
 ```
