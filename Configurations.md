@@ -1,18 +1,16 @@
-Out of the box, uSync is configured to work in a development environment where one or more developers are working on an umbraco solution.
+uSync has been written to support a number of diffrent ways of working, here are a few examples, but there are probibly many more we haven't thought off.
 
-### Setup
-The assumed setup of uSync is:
+# Standard 
+`Import = True, ExporAtStartup = False, ExportOnSave = True`
+Multiple developers, each working on an independent version of umbraco (no shared files or db).
 
-1. each developer has their own copy of umbraco, pointing to their own database,
-2. using either file copies or source control, developers keep the files in their local umbraco installs in sync (but not any database files).
-3. uSync then imports and configuration changes when a site is started (`Import`), and is saves any changes made in umbraco by the developer (`ExportOnSave`).
+* At start up uSync will import any settings from disk into umbraco.
+* whenever some configuration item is saved in umbraco uSync will write the change to disk.
 
-### Config
-the uSync configuration is controlled in `uSyncBackOffice.config`. for the default config. 
+if you then share the uSync folder (or better still use source control) each developer should remain in sync with other developers when they check out the latest version of the files.
 
-```
-<Import>True</Import>
-<ExportAtStartup>False</ExportAtStartup>
-<ExportOnSave>True</ExportOnSave>
-<WatchForFileChanges>false</WatchForFileChanges> 
-```
+# Deployment 
+* Developer Site : `Import = True, ExporAtStartup = False, ExportOnSave = True`
+* Server : `Import = True, ExporAtStartup = False, ExportOnSave = False`
+
+Developer pushing changes to a server, when a developer has changes they want to make to a server, they make them on their own copy and push the files to the server - they then either restart the site on the server or use the dashboard to run an import, uSync will identify the changes and push them into umbraco.
