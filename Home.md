@@ -12,7 +12,7 @@ if you have used uSync before, backoffice does all the things you expect uSync t
 
 uSyncBack office consists of:
 * bin/Jumoo.uSync.BackOffice.dll
-* Config/uSyncBackOffice.Config
+* Config/[[uSyncBackOffice.Config]]
 
 The back office dashboard page is also part of the package, although not needed to run uSync
 * bin/Jumoo.uSync.BackOffice.UI.dll
@@ -20,6 +20,10 @@ The back office dashboard page is also part of the package, although not needed 
 
 ### uSync.Core
 for uSync 3 we have separated out the serialize/deserialization and the writing things to and from disk - uSync.Core does all the serialization and deserialization. On its own uSync.Core does nothing, it needs something else to tell it to do something. 
+
+the core consists of two files
+* bin/Jumoo.uSync.Core.dll
+* Config/[[uSyncCore.config]]
 
 ### uSync.Migrations
 Migrations is a variation on how backoffice work, instead of importing and export and listening for saves. migrations lets you create a migration snapshot when you want to. 
