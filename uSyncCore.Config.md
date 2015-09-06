@@ -23,5 +23,7 @@ uSync uses mappings to translate IDs between umbraco instances. when exporting a
 Most of these values exsit to help uSync zone in on the exact place where the ID is stored, you don't need to provide all the elements (although without a matching DataTypeId no mapping will be attempted) but the more info you provide the less chance that uSync will miss identify something as an ID when it's not. 
 
 **MappingType**: type of object ID will relate to (content (inc media), tab, mediatype, doctype) 
+
 **ValueAlias**: What is the name of the alias where the ID is stored.
-**ValueStorageType **: type of storage (json, text, Number) - 
+
+**ValueStorageType**: type of storage (json, text, Number) - 
